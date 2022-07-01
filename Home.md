@@ -52,6 +52,7 @@ Here is an documentation of functions in the utils
     * To use:
     * ```int [name] = [name of int variable].ReverseInt();```
 13. SpongebobCase
+    * Extension method
     * Makes spongebob case
     * Example: input = "Hello"
     * Output: "HeLlO"
@@ -61,3 +62,29 @@ Here is an documentation of functions in the utils
     * Returns IntPtr of given int array
     * To use:
     * ```IntPtr [name] = GetAddressOfIntArray([name of int array]);```
+15. GetSumPairs
+    * Returns sum pairs
+    * To use:
+    * ```foreach(var [name] in GetSumPairs([int array], [target number])){ // Some code }```
+    * Input: array = 1,9,5,4,8,3; target number = 10
+    * Output: 1,9; 9,1
+16. GetSumTripletPairs
+    * Same as GetSumPairs but this returns sum of three numbers
+    * To use:
+    * ```foreach(var [name] in GetSumTripletPairs([int array], [target number])){ // Some code }```
+    * Input: array = 1,9,5,4,8,3; target number = 18
+    * Output: (1, 9, 8) (1, 8, 9) (9, 1, 8) (9, 5, 4) (9, 4, 5) (9, 8, 1) (5, 9, 4) (5, 5, 8) (5, 4, 9) (5, 8, 5) (4, 9, 5) (4, 5, 9) (8, 1, 9) (8, 9, 1)
+17. RandomCase
+    * Randomizes case of given text
+    * Extension method 
+    * To use:
+    * ```string [name] = [string].RandomCase;```
+    * Example: Input = "Hello" Output = "HelLo"
+18. RandomString
+    * Makes random string of given length
+    * To use:
+    * ```string [name] = RandomString([length]);```
+19. ListWithRandomValues
+    * Returns list with random values of given type and length
+    * To use:
+    * ```List<[type]> [name] = ListWithRandomValues<[same type]>([length]);```
