@@ -88,3 +88,41 @@ Here is an documentation of functions in the utils
     * Returns list with random values of given type and length
     * To use:
     * ```List<[type]> [name] = ListWithRandomValues<[same type]>([length]);```
+20. AiUtils.SigmoidFunction.LogisticFunction
+    * Returns calculated sigmoid function
+    * ```int [name] = AiUtils.SigmoidFunction.LogisticFunction([double]);```
+21. AiUtils.LinRegression.LinearRegression
+    * Returns calculated propability from given dataset
+    * ```double [name] = AiUtils.LinRegression.LinearRegression([dataset], [value to predict]);```
+22. RandomUtils.RadianToDegreess
+    * Calculates degrees from radians
+    * There is same method but reverse
+    * ```double [name] = RandomUtils.RadianToDegrees([radians]);```
+23. RandomUtils.CelsiusToFahrenhait
+    * Calculates celsius from fahrenhait
+    * There is same method for reverse operation
+    * ```float [name] = RandomUtils.CelsiusToFahrenhait([celsius]);```
+24. RandomUtils.ReverseCase
+    * Reverses case of given text
+    * ```string [name] = RandomUtils.ReverseCase([text]);```
+25. RandomUtils.PatternSearch
+    * Returns number of paterns found in given string
+    * ```int[] [name] = RandomUtils.PatternSearch([input], [pattern]);```
+26. RandomUtils.StringAutoCompleter
+    * Completes given text from given list
+    * ```string[] [name] = RandomUtils.StringAutoCompleter([words], [word to auto complete]);```
+27. RandomUtils.HideInImage
+    * Hides given text in image
+    * ```HideInImage([path], [text]);```
+28. MusicConsole.PianoChords
+    * Class of piano notes
+    * ```MusicConsole.PianoChords.C4;```
+29. MusicConsole.PlaySong
+    * Plays song with given chords
+    * ```MusicConsole.PlaySong([int array]);```
+30. CollectionUtils.FisherYatesShuffleNew
+    * Shuffles given list
+    * ```[name of list].FisherYatesShuffleNew();```
+31. CollectionUtils.SelectionSort
+    * Sorts list with selection sort algo
+    * ```[name of list].SelectionSort();```
