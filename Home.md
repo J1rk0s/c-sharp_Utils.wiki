@@ -126,3 +126,6 @@ Here is an documentation of functions in the utils
 31. CollectionUtils.SelectionSort
     * Sorts list with selection sort algo
     * ```[name of list].SelectionSort();```
+
+# TODO
+Add documentation for math utils and other updated utils
