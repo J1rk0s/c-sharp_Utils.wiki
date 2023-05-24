@@ -2,89 +2,87 @@
 Here is an documentation of functions in the utils
 
 ## Methods
-1. ReverseString method
+1. RandomUtils.ReverseString method
     * Reverses input string and returns it
     * It is a extension method and to use it write:
     * ```[name] = [name].ReverseString();```
-2. Input
+2. RandomUtils.Input
     * Adds a python like input
     * To use it type:
     * ```[data type] [name] = Input<[Data type]>([prompt txt]);```
-3. Capitalize
+3. RandomUtils.Capitalize
     * This one is self explanatory
     * Capitalizes a string
     * This is also an extension method
     * To use it write:
     * ```[name] = [name].Capitalize();```
-4. QuadraticEquationDiscriminant
+4. MathUtils.QuadraticEquationDiscriminant
     * This method calculates discriminant from quadratic equation
     * To use it write:
     * ```int [name] = QuadraticEquationDiscriminant([int a], [int b], [int c]);```
-5. BinarySearch
+5. CollectionUtils.BinarySearch
     * This a binary search algorithm
     * To use it write:
     * ```int [name] = BinarySearch([array a], [name of number to be found in array]);```
-6. EuclidAlgo
+6. MathUtils.EuclidAlgo
    * This is a euclid algorithm
-7. MultiplyAllInArray
+7. CollectionUtils.MultiplyAllInArray
     * This one is also self explanatory
     * It is also an extension method
     * It multiplies all numbers an a given array
-8. RegexExpressions
+8. RandomUtils.RegexExpressions
     * This is a struct of some usefull regex expressions
-9. Similar
+9. RandomUtils.Similar
     * This is an extension method
     * Returns similar strings from inputed text
     * To use:
     * ```string[] [variable name] = [string name].Similar();```
-10. RemoveDuplicates
+10. CollectionUtils.RemoveDuplicates
     * Extension method
     * Removes duplicates from List or Array
     * To use:
     * ```[list or array name] = [list or array name].RemoveDuplicates();```
-11. LinearSearchAlgo
+11. CollectionUtils.LinearSearchAlgo
     * Performs linear search on given array
     * To use:
     * ```int? [name] = LinearSearchAlgo([array name], [target number]);```
-12. ReverseInt
+12. RandomUtils.ReverseInt
     * Same as ReverseString but this one reverses ints
     * Extension method
     * To use:
     * ```int [name] = [name of int variable].ReverseInt();```
-13. SpongebobCase
+13. RandomUtils.SpongebobCase
     * Extension method
     * Makes spongebob case
     * Example: input = "Hello"
     * Output: "HeLlO"
     * To use:
     * ```string [name] = SpongebobCase([some string]);```
-14. GetAddressOfIntArray
-    * Returns IntPtr of given int array
-    * To use:
-    * ```IntPtr [name] = GetAddressOfIntArray([name of int array]);```
-15. GetSumPairs
+14. CollectionUtils.MultiplyAllInList
+    * Multiplies all values in list
+15. CollectionUtils.GetSumPairs
     * Returns sum pairs
     * To use:
     * ```foreach(var [name] in GetSumPairs([int array], [target number])){ // Some code }```
     * Input: array = 1,9,5,4,8,3; target number = 10
     * Output: 1,9; 9,1
-16. GetSumTripletPairs
+16. CollectionUtils.GetSumTripletPairs
     * Same as GetSumPairs but this returns sum of three numbers
     * To use:
     * ```foreach(var [name] in GetSumTripletPairs([int array], [target number])){ // Some code }```
     * Input: array = 1,9,5,4,8,3; target number = 18
     * Output: (1, 9, 8) (1, 8, 9) (9, 1, 8) (9, 5, 4) (9, 4, 5) (9, 8, 1) (5, 9, 4) (5, 5, 8) (5, 4, 9) (5, 8, 5) (4, 9, 5) (4, 5, 9) (8, 1, 9) (8, 9, 1)
-17. RandomCase
+17. RandomUtils.RandomCase
     * Randomizes case of given text
     * Extension method 
     * To use:
     * ```string [name] = [string].RandomCase;```
     * Example: Input = "Hello" Output = "HelLo"
-18. RandomString
+18. RandomUtils.RandomString
     * Makes random string of given length
     * To use:
     * ```string [name] = RandomString([length]);```
-19. ListWithRandomValues
+19. CollectionUtils.ListWithRandomValues
     * Returns list with random values of given type and length
     * To use:
     * ```List<[type]> [name] = ListWithRandomValues<[same type]>([length]);```
